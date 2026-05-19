@@ -1,0 +1,9 @@
+bash scripts/survival/DMSS_blca_surv.sh 0 HPL10_zy_DMSS_5_B64
+
+bash scripts/survival/DMSS_kirc_surv.sh 0 HPL10_zy_DMSS_5_B64
+
+bash scripts/survival/DMSS_luad_surv.sh 0 HPL10_zy_DMSS_5_B64
+
+bash scripts/survival/DMSS_stad_surv.sh 0 HPL10_zy_DMSS_5_B64
+
+bash scripts/survival/DMSScoadread_surv.sh 0 HPL10_zy_DMSS_5_B64
